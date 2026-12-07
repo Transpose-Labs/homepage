@@ -489,6 +489,18 @@
     font-size: 0.72rem;
     color: var(--muted);
   }
+  .legal-links {
+    margin-top: 8px;
+    font-size: 0.72rem;
+  }
+  .legal-links a {
+    color: var(--muted);
+    text-decoration: none;
+  }
+  .legal-links a:hover {
+    color: var(--blue);
+    text-decoration: underline;
+  }
 </style>
 </head>
 <body>
@@ -597,6 +609,7 @@
         <p>Transpose Labs acknowledges the Traditional Owners of the lands on which we work, and recognises their continuing connection to land, sea and community. We pay our respects to Elders past, present and emerging.</p>
       </div>
       <p class="copyright">&copy; <span id="year">2026</span> Transpose Labs Pty Ltd | ABN 72 700 381 595 | 1/457-459 Elizabeth Street, Surry Hills, NSW 2010, Australia | 1300 250 407</p>
+      <p class="legal-links"><a href="/privacy">Privacy Policy</a><span class="contact-sep">|</span><a href="/terms">Terms</a></p>
     </div>
   </footer>
   <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
